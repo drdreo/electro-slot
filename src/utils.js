@@ -149,6 +149,7 @@ function getValueOfSymbol(symbol, connectedReels) {
         8: [1, 1.5, 3, 5]
     };
 
+    // eslint-disable-next-line no-unused-vars
     const rig_payTable = {
         1: [0.05, 0.1, 0.2, 0.3],
         2: [0.05, 0.1, 0.2, 0.3],

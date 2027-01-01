@@ -23,6 +23,7 @@ function App() {
             }, context.win ? 2000 : 100);
         }
         return () => clearTimeout(t);
+        // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [autospin, context.finished, context.win]);
 
     return (
